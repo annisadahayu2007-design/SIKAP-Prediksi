@@ -1,0 +1,7 @@
+text
+
+
+sreamlit
+numpy
+pandas
+matplotlib
