@@ -1,7 +1,4 @@
-text
-
-
-sreamlit
+streamlit
 numpy
 pandas
 matplotlib
